@@ -1,3 +1,4 @@
+console.log('it works');
 // PRIMO ESERCIZIO
 // - Creo una lista array con dentro le mail degli invitati
 // - Chiedo all'utente la sua mail personale
@@ -5,22 +6,56 @@
 // - SE è presente lo lascio entrare
 // - ALTRIMENTI no
 
-console.log('it works');
 const mail = ['salvatore@gmail.com', 'giovanni@gmail.com', 'ezio@gmail.com', 'jsfaschifo@gmail.com', 'ioodiojs@gmail.com']
 let amiinvited = prompt('Insert your mail here to check if you are invited');
-for (i = 0; i <= 4; i++) {
+let youarein = false;
+for (let i = 0; i < mail.length; i++) {
     if (amiinvited === mail[i]) {
-    console.log('You are in')
-    break
-}   
-else {
-    console.log('Denied access')
-} 
+    youarein = true;
+}
+}
+if (youarein) {
+    console.log('You are in!');
+} else {
+    console.log('Access denied');
 }
 
 
 // SECONDO ESERCIZIO
+// - Creo due variabili modificabili (let), una per l'utente, una per il PC
 // - 
 // - 
-// - 
-// - 
+// -
+
+let pcnumber = Math.floor(Math.random()* 6 + 1)
+let usernumber = Math.floor(Math.random()* 6 + 1)
+console.log(pcnumber);
+console.log(usernumber);
+
+if (pcnumber > usernumber) {
+    console.log('PC won!');
+}
+else if (pcnumber < usernumber) {
+    console.log('User won!');
+}
+else {
+    console.log('Nobody won!');
+}
+
+
+/* 
+OPPURE
+let pcnumber = Math.floor(Math.random()* 6 + 1)
+let usernumber = Math.floor(Math.random()* 6 + 1)
+let message
+
+if (pcnumber > usernumber) {
+    message = "PC won!"
+} else if (pcnumber < usernumber) {
+    message = "User won!";
+}
+else {
+    message = "Nobody won";
+}
+console.log(pcnumber, usernumber, message); 
+*/
