@@ -8,7 +8,7 @@
 console.log('it works');
 const mail = ['salvatore@gmail.com', 'giovanni@gmail.com', 'ezio@gmail.com', 'jsfaschifo@gmail.com', 'ioodiojs@gmail.com']
 let amiinvited = prompt('Insert your mail here to check if you are invited');
-for (i = 0; i <= 5; i++) {
+for (i = 0; i <= 4; i++) {
     if (amiinvited === mail[i]) {
     console.log('You are in')
     break
